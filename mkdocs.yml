@@ -1,0 +1,47 @@
+site_name: Muhammad Ibrar (Data Scientist and AI Engineer )
+site_url: https://merality.github.io/
+# site_url: https://merality.github.io/merality-portfolio/
+site_description: My personal portfolio website
+
+nav:
+  - Home: index.md
+  - projects: projects.md
+  - Resume: resume.md
+  - Blog: blog.md
+  - skills: skills.md
+  - Contact: contact.md
+  - About: about.md
+
+# theme: readthedocs
+theme: mkdocs
+# theme:
+#   name: material
+#   palette:
+#    scheme: default
+#    toggle:
+#      icon: material/lightbulb-outline
+#      name: Switch to dark mode
+#      dark: "Dark"
+#
+
+# theme: readthedocs
+theme: mkdocs
+# theme:
+#   name: material
+#   palette:
+#    scheme: default
+#    toggle:
+#      icon: material/lightbulb-outline
+#      name: Switch to dark mode
+#      dark: "Dark"
+#      light: "Light"
+
+# site_dir: docs
+# docs_dir: .
+
+# nav:
+#   - Home: index.md
+#   - About: about.md
+#   - Projects: projects.md
+#   - Contact: contact.md
+
